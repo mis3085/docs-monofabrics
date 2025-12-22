@@ -3,123 +3,458 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://smp.monofabrics.com/ru/msg3/message-blog-8/</loc>
+    <loc>https://smp.monofabrics.com/ru/blog-4/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.monofabrics.com/en/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/en/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.monofabrics.com/de/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/de/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.monofabrics.com/es/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/es/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.monofabrics.com/fr/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/fr/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.monofabrics.com/it/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/it/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.monofabrics.com/pt/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/pt/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.monofabrics.com/ar/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/ar/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.monofabrics.com/hi/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/hi/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.monofabrics.com/ja/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/ja/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.monofabrics.com/ko/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/ko/blog-4/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/blog-4/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.monofabrics.com/ru/msg3/message-blog-8/"
+      href="https://smp.monofabrics.com/ru/blog-4/"
     />
   </url>
   <url>
-    <loc>https://smp.monofabrics.com/ru/msg3/</loc>
+    <loc>https://smp.monofabrics.com/ru/shop/double-sided-jacquard-14/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.monofabrics.com/en/msg3/"
+      href="https://smp.monofabrics.com/en/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.monofabrics.com/de/msg3/"
+      href="https://smp.monofabrics.com/de/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.monofabrics.com/es/msg3/"
+      href="https://smp.monofabrics.com/es/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.monofabrics.com/fr/msg3/"
+      href="https://smp.monofabrics.com/fr/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.monofabrics.com/it/msg3/"
+      href="https://smp.monofabrics.com/it/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.monofabrics.com/pt/msg3/"
+      href="https://smp.monofabrics.com/pt/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.monofabrics.com/ar/msg3/"
+      href="https://smp.monofabrics.com/ar/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.monofabrics.com/hi/msg3/"
+      href="https://smp.monofabrics.com/hi/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.monofabrics.com/ja/msg3/"
+      href="https://smp.monofabrics.com/ja/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.monofabrics.com/ko/msg3/"
+      href="https://smp.monofabrics.com/ko/shop/double-sided-jacquard-14/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/double-sided-jacquard-14/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.monofabrics.com/ru/msg3/"
+      href="https://smp.monofabrics.com/ru/shop/double-sided-jacquard-14/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/double-jersey-knitted-fabric-11/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/double-jersey-knitted-fabric-11/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/double-jersey-knitted-fabric-11/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/jacquard-sandwich-cloth-16/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/jacquard-sandwich-cloth-16/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/jacquard-sandwich-cloth-16/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/jacquard-knitted-fabric-13/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/jacquard-knitted-fabric-13/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/jacquard-knitted-fabric-13/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shoe-fabric/protective-fabric/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shoe-fabric/protective-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shoe-fabric/protective-fabric/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/"
     />
   </url>
   <url>
@@ -158,23 +493,23 @@
     />
     <xhtml:link
       rel="alternate"
-      hreflang="hi"
-      href="https://smp.monofabrics.com/hi/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="ko"
-      href="https://smp.monofabrics.com/ko/"
-    />
-    <xhtml:link
-      rel="alternate"
       hreflang="ar"
       href="https://smp.monofabrics.com/ar/"
     />
     <xhtml:link
       rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/"
+    />
+    <xhtml:link
+      rel="alternate"
       hreflang="ja"
       href="https://smp.monofabrics.com/ja/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/"
     />
     <xhtml:link
       rel="alternate"
@@ -188,63 +523,523 @@
     />
   </url>
   <url>
-    <loc>https://smp.monofabrics.com/ru/knitted-fabric/final-using/</loc>
+    <loc>https://smp.monofabrics.com/ru/shop/custom-knitted-fabric-9/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.monofabrics.com/en/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/en/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.monofabrics.com/de/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/de/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.monofabrics.com/es/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/es/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.monofabrics.com/fr/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/fr/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.monofabrics.com/it/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/it/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.monofabrics.com/pt/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/pt/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.monofabrics.com/ar/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/ar/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.monofabrics.com/hi/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/hi/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.monofabrics.com/ja/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/ja/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.monofabrics.com/ko/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/ko/shop/custom-knitted-fabric-9/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/custom-knitted-fabric-9/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.monofabrics.com/ru/knitted-fabric/final-using/"
+      href="https://smp.monofabrics.com/ru/shop/custom-knitted-fabric-9/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shoe-fabric/medical-fabric/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shoe-fabric/medical-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shoe-fabric/medical-fabric/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shoe-fabric/fashion-fabric/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shoe-fabric/fashion-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shoe-fabric/fashion-fabric/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/single-jersey-knitted-fabric-10/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/single-jersey-knitted-fabric-10/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/single-jersey-knitted-fabric-10/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/single-sided-jacquard-15/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/single-sided-jacquard-15/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/single-sided-jacquard-15/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/specialty-yarn-applications-26/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/specialty-yarn-applications-26/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/specialty-yarn-applications-26/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/functional-yarn-applications-19/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/functional-yarn-applications-19/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/functional-yarn-applications-19/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shoe-fabric/industrial-fabric/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shoe-fabric/industrial-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shoe-fabric/industrial-fabric/"
     />
   </url>
   <url>
@@ -313,128 +1108,393 @@
     />
   </url>
   <url>
-    <loc>https://smp.monofabrics.com/ru/contact/</loc>
+    <loc>https://smp.monofabrics.com/ru/contactus/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.monofabrics.com/en/contact/"
+      href="https://smp.monofabrics.com/en/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.monofabrics.com/de/contact/"
+      href="https://smp.monofabrics.com/de/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.monofabrics.com/es/contact/"
+      href="https://smp.monofabrics.com/es/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.monofabrics.com/fr/contact/"
+      href="https://smp.monofabrics.com/fr/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.monofabrics.com/it/contact/"
+      href="https://smp.monofabrics.com/it/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.monofabrics.com/pt/contact/"
+      href="https://smp.monofabrics.com/pt/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.monofabrics.com/ar/contact/"
+      href="https://smp.monofabrics.com/ar/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.monofabrics.com/hi/contact/"
+      href="https://smp.monofabrics.com/hi/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.monofabrics.com/ja/contact/"
+      href="https://smp.monofabrics.com/ja/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.monofabrics.com/ko/contact/"
+      href="https://smp.monofabrics.com/ko/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="zh-tw"
-      href="https://smp.monofabrics.com/zh-tw/contact/"
+      href="https://smp.monofabrics.com/zh-tw/contactus/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.monofabrics.com/ru/contact/"
+      href="https://smp.monofabrics.com/ru/contactus/"
     />
   </url>
   <url>
-    <loc>https://smp.monofabrics.com/ru/knitted-fabric/</loc>
+    <loc>https://smp.monofabrics.com/ru/company-profile/certification/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://smp.monofabrics.com/en/knitted-fabric/"
+      href="https://smp.monofabrics.com/en/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="de"
-      href="https://smp.monofabrics.com/de/knitted-fabric/"
+      href="https://smp.monofabrics.com/de/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="es"
-      href="https://smp.monofabrics.com/es/knitted-fabric/"
+      href="https://smp.monofabrics.com/es/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="https://smp.monofabrics.com/fr/knitted-fabric/"
+      href="https://smp.monofabrics.com/fr/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="it"
-      href="https://smp.monofabrics.com/it/knitted-fabric/"
+      href="https://smp.monofabrics.com/it/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="pt"
-      href="https://smp.monofabrics.com/pt/knitted-fabric/"
+      href="https://smp.monofabrics.com/pt/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ar"
-      href="https://smp.monofabrics.com/ar/knitted-fabric/"
+      href="https://smp.monofabrics.com/ar/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="hi"
-      href="https://smp.monofabrics.com/hi/knitted-fabric/"
+      href="https://smp.monofabrics.com/hi/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ja"
-      href="https://smp.monofabrics.com/ja/knitted-fabric/"
+      href="https://smp.monofabrics.com/ja/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ko"
-      href="https://smp.monofabrics.com/ko/knitted-fabric/"
+      href="https://smp.monofabrics.com/ko/company-profile/certification/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/company-profile/certification/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="ru"
-      href="https://smp.monofabrics.com/ru/knitted-fabric/"
+      href="https://smp.monofabrics.com/ru/company-profile/certification/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/spacer-fabric-12/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/spacer-fabric-12/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/spacer-fabric-12/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shoe-fabric/bag-fabric/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shoe-fabric/bag-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shoe-fabric/bag-fabric/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shoe-fabric/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shoe-fabric/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shoe-fabric/"
+    />
+  </url>
+  <url>
+    <loc>https://smp.monofabrics.com/ru/shop/eco-friendly-yarn-applications-27/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://smp.monofabrics.com/en/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="https://smp.monofabrics.com/de/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="https://smp.monofabrics.com/es/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="fr"
+      href="https://smp.monofabrics.com/fr/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="it"
+      href="https://smp.monofabrics.com/it/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="pt"
+      href="https://smp.monofabrics.com/pt/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ar"
+      href="https://smp.monofabrics.com/ar/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="hi"
+      href="https://smp.monofabrics.com/hi/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ja"
+      href="https://smp.monofabrics.com/ja/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ko"
+      href="https://smp.monofabrics.com/ko/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-tw"
+      href="https://smp.monofabrics.com/zh-tw/shop/eco-friendly-yarn-applications-27/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://smp.monofabrics.com/ru/shop/eco-friendly-yarn-applications-27/"
     />
   </url>
 </urlset>
